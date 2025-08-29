@@ -1,0 +1,13 @@
+com/example/url2pdf/rmi/NodeCoordinator.class
+com/example/url2pdf/Node.class
+com/example/url2pdf/Dto$RequestStatusResponse.class
+com/example/url2pdf/Dto$ItemStatus.class
+com/example/url2pdf/Dto$FilePayload.class
+com/example/url2pdf/PdfGenerator.class
+com/example/url2pdf/Dto$Task.class
+com/example/url2pdf/NodeConfig.class
+com/example/url2pdf/Dto$Result.class
+com/example/url2pdf/Dto.class
+com/example/url2pdf/TaskProcessor.class
+com/example/url2pdf/Dto$SubmitResponseDto.class
+com/example/url2pdf/Dto$FileInfo.class
